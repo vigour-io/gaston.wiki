@@ -1,7 +1,7 @@
 # Gaston - the ultimate dev tool - by vigour.io
 
 ### index
-- [what is it?](#what-is-it)  
+- [what is Gaston?](https://github.com/vigour-io/gaston/wiki/What-is-Gaston%3F)  
 - [installing Gaston](#installing)  
 - [quick start](#quick-start)  
 - [testing with gaston](#testing)  
