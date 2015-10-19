@@ -16,4 +16,3 @@
 - your development flow will become even more agile (not that kind, no scrum here)
 - source-maps for javascript working out of the box
  - no source-maps for css, but we advocate a component approach so you always know which source file to edit
- - there's also something called <a href="#smaps">**smaps**</a> that we're developing here, which brings some magic to the way we work with source mapping, and might replace that overhead completely.
